@@ -1,0 +1,47 @@
+name: Bug report
+description: Report incorrect CapCut/Discord state detection
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: CapCut Rich Presence version
+      placeholder: "1.0.2"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+    validations:
+      required: true
+  - type: input
+    id: capcut
+    attributes:
+      label: CapCut Desktop version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Discord state
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Discord state
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Paste relevant diagnostic text after removing anything private.

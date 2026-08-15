@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+dist/
+release/
+artifacts/
+*.user
+*.suo
+*.cache
+capcut-draft-diagnostic.txt
+capcut-export-probe-*.txt
+crash-*.log
+Thumbs.db
+Desktop.ini
+.DS_Store

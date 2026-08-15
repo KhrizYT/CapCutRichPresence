@@ -1,0 +1,13 @@
+{
+  "discordApplicationId": "PUT_YOUR_DISCORD_APPLICATION_ID_HERE",
+  "pollIntervalMs": 500,
+  "showProjectName": true,
+  "showElapsedTime": true,
+  "detailsText": "Editing in CapCut",
+  "hiddenProjectText": "Editing a project",
+  "browsingText": "Browsing projects",
+  "startWithWindows": false,
+  "draftRoots": [],
+  "browsingStateText": "No project open",
+  "exportDetailsText": "Exporting in CapCut"
+}

@@ -1,0 +1,2 @@
+CapCut Rich Presence
+Version: 1.0.2
